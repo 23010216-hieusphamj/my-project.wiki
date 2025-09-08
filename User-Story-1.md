@@ -6,17 +6,28 @@
 - **Đặc điểm**: Dễ học, có cộng đồng hỗ trợ lớn, là nền tảng của nhiều ứng dụng web.
 
 ## 1.2 Cú pháp PHP
-- **Đóng/mở thẻ**: `<?php // code ?>`
-- **In ra màn hình**: `<?php echo "Hello World"; ?>`
+- **Đóng/mở thẻ**:
+```php 
+`<?php // code ?>`
+```
+- **In ra màn hình**:
+```php
+`<?php echo "Hello World"; ?>`
+```
 - **Comment**:
-    - `//` hoặc `#` cho comment 1 dòng.
-    - `/* */` cho comment nhiều dòng.
+```php
+`//` hoặc `#` cho comment 1 dòng.
+`/* */` cho comment nhiều dòng.
+```
 - **Kiểu dữ liệu cơ bản**:
     - `Integer`: `42`
     - `Float`: `3.14`
     - `String`: `"Hello"`
     - `Boolean`: `true`/`false`
-    - `Array`: `$colors = array("red", "blue", "green");`
+    - `Array`:
+```php
+`$colors = array("red", "blue", "green");`
+```
 
 ## 1.3 Cấu trúc điều khiển
 - **Toán tử logic**: `&&`, `||`, `!`, ...
