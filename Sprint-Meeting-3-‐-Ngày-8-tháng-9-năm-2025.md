@@ -42,14 +42,15 @@ Route::get('/user', function () {
 
 ```bash
 php artisan make:controller UserController
-
+```
 **Ví dụ về Controller:**
-
+```
 http://googleusercontent.com/immersive_entry_chip/2
-
+```
 **Ví dụ về View (tệp `resources/views/user/profile.blade.php`):**
-
+```
 http://googleusercontent.com/immersive_entry_chip/3
+```
 ---
 ### 2.3 Database Migration
 **Migration:** Là cơ chế quản lý cấu trúc cơ sở dữ liệu (tạo bảng, thêm cột, sửa đổi...) bằng code, giúp việc cộng tác và triển khai trở nên dễ dàng hơn.
@@ -70,14 +71,15 @@ http://googleusercontent.com/immersive_entry_chip/4
 **Để tạo một model, sử dụng lệnh Artisan:**
 ```bash
 php artisan make:model Course
-
+```
 **Ví dụ về thao tác với Eloquent:**
-
+```
 http://googleusercontent.com/immersive_entry_chip/5
+```
 **Sử dụng Model:**
 ```php
 <?php
-
+```
 use App\Models\Course;
 
 // Lấy tất cả bản ghi
