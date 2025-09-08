@@ -39,7 +39,7 @@ Route::get('/user', function () {
 - **View**: Là file giao diện hiển thị cho người dùng, được viết bằng HTML và Blade templating engine.
 
 **Ví dụ về Controller:**
-```
+```php
 class UserController extends Controller {
     public function getUser($id) {
         $user = User::find($id);
@@ -48,7 +48,7 @@ class UserController extends Controller {
 }
 ```
 **Ví dụ về View (tệp `resources/views/user/profile.blade.php`):**
-```
+```php
 <!DOCTYPE html>
 <html>
 <head><title>Thông tin người dùng</title></head>
@@ -63,13 +63,13 @@ class UserController extends Controller {
 **Seeder:** sinh dữ liệu mẫu (user, product...).
 
 **Một số lệnh Artisan hữu ích:**
-```
+```php
 -   `php artisan migrate`: Chạy tất cả các migration chưa được thực thi.
 -   `php artisan db:seed`: Thêm dữ liệu mẫu vào cơ sở dữ liệu.
 -   `php artisan migrate:refresh`: Xóa toàn bộ cấu trúc DB hiện tại và chạy lại tất cả các migration.
 ```
 **Ví dụ về Migration:**
-```
+```php
 public function up() {
     Schema::create('users', function (Blueprint $table) {
         $table->id();
@@ -91,7 +91,7 @@ public function down() {
 php artisan make:model Course
 ```
 **Ví dụ về thao tác với Eloquent:**
-```
+```php
 // Lấy tất cả bản ghi
 $courses = Course::all();
 
