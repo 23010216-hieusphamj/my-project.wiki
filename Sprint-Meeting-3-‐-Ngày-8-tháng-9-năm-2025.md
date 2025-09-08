@@ -79,7 +79,6 @@ http://googleusercontent.com/immersive_entry_chip/5
 **Sử dụng Model:**
 ```php
 <?php
-```
 use App\Models\Course;
 
 // Lấy tất cả bản ghi
@@ -100,7 +99,7 @@ if ($course) {
 if ($course) {
     $course->delete();
 }
-
+```
 ---
 ## Tóm tắt
 -   **Routing:** Điều hướng các yêu cầu HTTP đến các Controller hoặc View tương ứng.
