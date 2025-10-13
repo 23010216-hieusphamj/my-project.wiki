@@ -1,7 +1,6 @@
 # Chương 1: Giới thiệu về PHP và Laravel – Khóa Coursera (Khóa 1)
 
 ## KHÓA HỌC: Laravel Framework and PHP – Coursera
-### MODULE 1
 
 ---
 
